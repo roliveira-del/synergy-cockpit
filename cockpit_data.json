@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T16:08:04",
+  "generated_at": "2026-12-02T16:20:24",
   "weeks": {
     "2026-KW49": {
       "start": "2026-11-30T00:00:00",
@@ -37,9 +37,9 @@
       },
       "Robin": {
         "outbound": 101,
-        "wirk_calls": 14,
+        "wirk_calls": 15,
         "answered_outbound": 67,
-        "duration_sec": 10985,
+        "duration_sec": 11800,
         "total_calls": 103,
         "neue_kandidaten": 1,
         "neue_jobs": 2,
@@ -56,19 +56,19 @@
         "per_day_wirk": {
           "2026-11-30": 5,
           "2026-12-01": 5,
-          "2026-12-02": 4
+          "2026-12-02": 5
         },
         "per_day_kandidaten": {
           "2026-11-30": 1
         },
         "connect_rate": 66.33663366336634,
-        "avg_dur_min": 1.7775080906148868
+        "avg_dur_min": 1.9093851132686084
       },
       "Paul": {
         "outbound": 103,
-        "wirk_calls": 35,
+        "wirk_calls": 36,
         "answered_outbound": 84,
-        "duration_sec": 20593,
+        "duration_sec": 22155,
         "total_calls": 106,
         "neue_kandidaten": 6,
         "neue_jobs": 2,
@@ -85,7 +85,7 @@
         "per_day_wirk": {
           "2026-11-30": 12,
           "2026-12-01": 11,
-          "2026-12-02": 12
+          "2026-12-02": 13
         },
         "per_day_kandidaten": {
           "2026-12-02": 1,
@@ -93,7 +93,7 @@
           "2026-11-30": 1
         },
         "connect_rate": 81.55339805825243,
-        "avg_dur_min": 3.2378930817610065
+        "avg_dur_min": 3.483490566037736
       }
     },
     "2026-KW48": {
@@ -547,9 +547,9 @@
     },
     "Robin": {
       "outbound": 56,
-      "wirk_calls": 9,
+      "wirk_calls": 10,
       "answered_outbound": 39,
-      "duration_sec": 5427,
+      "duration_sec": 6242,
       "total_calls": 58,
       "neue_kandidaten": 0,
       "neue_jobs": 0,
@@ -564,17 +564,17 @@
       },
       "per_day_wirk": {
         "2026-12-01": 5,
-        "2026-12-02": 4
+        "2026-12-02": 5
       },
       "per_day_kandidaten": {},
       "connect_rate": 69.64285714285714,
-      "avg_dur_min": 1.5594827586206896
+      "avg_dur_min": 1.7936781609195402
     },
     "Paul": {
       "outbound": 65,
-      "wirk_calls": 23,
+      "wirk_calls": 24,
       "answered_outbound": 58,
-      "duration_sec": 14516,
+      "duration_sec": 16078,
       "total_calls": 67,
       "neue_kandidaten": 5,
       "neue_jobs": 1,
@@ -589,14 +589,14 @@
       },
       "per_day_wirk": {
         "2026-12-01": 11,
-        "2026-12-02": 12
+        "2026-12-02": 13
       },
       "per_day_kandidaten": {
         "2026-12-02": 1,
         "2026-12-01": 4
       },
       "connect_rate": 89.23076923076924,
-      "avg_dur_min": 3.610945273631841
+      "avg_dur_min": 3.999502487562189
     }
   },
   "days": {
@@ -780,9 +780,9 @@
       },
       "Robin": {
         "outbound": 28,
-        "wirk_calls": 4,
+        "wirk_calls": 5,
         "answered_outbound": 20,
-        "duration_sec": 1729,
+        "duration_sec": 2544,
         "total_calls": 30,
         "neue_kandidaten": 0,
         "neue_jobs": 0,
@@ -795,17 +795,17 @@
           "2026-12-02": 30
         },
         "per_day_wirk": {
-          "2026-12-02": 4
+          "2026-12-02": 5
         },
         "per_day_kandidaten": {},
         "connect_rate": 71.42857142857143,
-        "avg_dur_min": 0.9605555555555555
+        "avg_dur_min": 1.4133333333333333
       },
       "Paul": {
         "outbound": 38,
-        "wirk_calls": 12,
+        "wirk_calls": 13,
         "answered_outbound": 32,
-        "duration_sec": 5508,
+        "duration_sec": 7070,
         "total_calls": 39,
         "neue_kandidaten": 1,
         "neue_jobs": 0,
@@ -818,13 +818,13 @@
           "2026-12-02": 39
         },
         "per_day_wirk": {
-          "2026-12-02": 12
+          "2026-12-02": 13
         },
         "per_day_kandidaten": {
           "2026-12-02": 1
         },
         "connect_rate": 84.21052631578947,
-        "avg_dur_min": 2.353846153846154
+        "avg_dur_min": 3.0213675213675213
       }
     },
     "2026-11-23": {
