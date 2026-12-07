@@ -1,29 +1,31 @@
 {
-  "generated_at": "2026-12-07T10:27:57",
+  "generated_at": "2026-12-07T10:40:11",
   "weeks": {
     "2026-KW50": {
       "start": "2026-12-07T00:00:00",
       "end": "2026-12-13T23:59:59",
       "Kevin": {
-        "outbound": 5,
+        "outbound": 11,
         "wirk_calls": 0,
-        "answered_outbound": 3,
-        "duration_sec": 104,
-        "total_calls": 5,
-        "neue_kandidaten": 0,
+        "answered_outbound": 9,
+        "duration_sec": 262,
+        "total_calls": 11,
+        "neue_kandidaten": 6,
         "neue_jobs": 0,
-        "neue_kunden": 2,
+        "neue_kunden": 14,
         "assignments": 0,
         "sendouts": 0,
         "interviews": 0,
         "deals": 0,
         "per_day_calls": {
-          "2026-12-07": 5
+          "2026-12-07": 11
         },
         "per_day_wirk": {},
-        "per_day_kandidaten": {},
-        "connect_rate": 60.0,
-        "avg_dur_min": 0.3466666666666667
+        "per_day_kandidaten": {
+          "2026-12-07": 6
+        },
+        "connect_rate": 81.81818181818183,
+        "avg_dur_min": 0.3969696969696969
       },
       "Robin": {
         "outbound": 5,
@@ -398,7 +400,7 @@
         "total_calls": 161,
         "neue_kandidaten": 37,
         "neue_jobs": 5,
-        "neue_kunden": 43,
+        "neue_kunden": 41,
         "assignments": 5,
         "sendouts": 5,
         "interviews": 0,
@@ -497,14 +499,14 @@
     "start": "2026-12-01T00:00:00",
     "end": "2026-12-31T23:59:59",
     "Kevin": {
-      "outbound": 102,
+      "outbound": 108,
       "wirk_calls": 21,
-      "answered_outbound": 67,
-      "duration_sec": 12906,
-      "total_calls": 108,
-      "neue_kandidaten": 22,
+      "answered_outbound": 73,
+      "duration_sec": 13064,
+      "total_calls": 114,
+      "neue_kandidaten": 28,
       "neue_jobs": 3,
-      "neue_kunden": 27,
+      "neue_kunden": 39,
       "assignments": 2,
       "sendouts": 2,
       "interviews": 0,
@@ -515,7 +517,7 @@
         "2026-12-03": 29,
         "2026-12-04": 10,
         "2026-12-05": 1,
-        "2026-12-07": 5
+        "2026-12-07": 11
       },
       "per_day_wirk": {
         "2026-12-01": 9,
@@ -524,13 +526,14 @@
         "2026-12-04": 2
       },
       "per_day_kandidaten": {
+        "2026-12-07": 6,
         "2026-12-04": 4,
         "2026-12-03": 3,
         "2026-12-02": 8,
         "2026-12-01": 7
       },
-      "connect_rate": 65.68627450980392,
-      "avg_dur_min": 1.9916666666666667
+      "connect_rate": 67.5925925925926,
+      "avg_dur_min": 1.9099415204678363
     },
     "Robin": {
       "outbound": 97,
@@ -603,25 +606,27 @@
   "days": {
     "2026-12-07": {
       "Kevin": {
-        "outbound": 5,
+        "outbound": 11,
         "wirk_calls": 0,
-        "answered_outbound": 3,
-        "duration_sec": 104,
-        "total_calls": 5,
-        "neue_kandidaten": 0,
+        "answered_outbound": 9,
+        "duration_sec": 262,
+        "total_calls": 11,
+        "neue_kandidaten": 6,
         "neue_jobs": 0,
-        "neue_kunden": 2,
+        "neue_kunden": 14,
         "assignments": 0,
         "sendouts": 0,
         "interviews": 0,
         "deals": 0,
         "per_day_calls": {
-          "2026-12-07": 5
+          "2026-12-07": 11
         },
         "per_day_wirk": {},
-        "per_day_kandidaten": {},
-        "connect_rate": 60.0,
-        "avg_dur_min": 0.3466666666666667
+        "per_day_kandidaten": {
+          "2026-12-07": 6
+        },
+        "connect_rate": 81.81818181818183,
+        "avg_dur_min": 0.3969696969696969
       },
       "Robin": {
         "outbound": 5,
@@ -2136,7 +2141,7 @@
         "total_calls": 36,
         "neue_kandidaten": 6,
         "neue_jobs": 0,
-        "neue_kunden": 2,
+        "neue_kunden": 1,
         "assignments": 0,
         "sendouts": 0,
         "interviews": 0,
@@ -2428,7 +2433,7 @@
         "total_calls": 16,
         "neue_kandidaten": 10,
         "neue_jobs": 3,
-        "neue_kunden": 37,
+        "neue_kunden": 36,
         "assignments": 0,
         "sendouts": 0,
         "interviews": 0,
