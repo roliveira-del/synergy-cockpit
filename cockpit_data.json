@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T11:20:22",
+  "generated_at": "2026-12-10T11:32:33",
   "weeks": {
     "2026-KW50": {
       "start": "2026-12-07T00:00:00",
@@ -67,9 +67,9 @@
       },
       "Paul": {
         "outbound": 37,
-        "wirk_calls": 13,
+        "wirk_calls": 14,
         "answered_outbound": 30,
-        "duration_sec": 12177,
+        "duration_sec": 14144,
         "total_calls": 40,
         "neue_kandidaten": 12,
         "neue_jobs": 2,
@@ -85,14 +85,15 @@
         },
         "per_day_wirk": {
           "2026-12-07": 4,
-          "2026-12-09": 9
+          "2026-12-09": 9,
+          "2026-12-10": 1
         },
         "per_day_kandidaten": {
           "2026-12-09": 3,
           "2026-12-07": 9
         },
         "connect_rate": 81.08108108108108,
-        "avg_dur_min": 5.07375
+        "avg_dur_min": 5.8933333333333335
       }
     },
     "2026-KW49": {
@@ -612,9 +613,9 @@
     },
     "Paul": {
       "outbound": 142,
-      "wirk_calls": 50,
+      "wirk_calls": 51,
       "answered_outbound": 125,
-      "duration_sec": 37857,
+      "duration_sec": 39824,
       "total_calls": 148,
       "neue_kandidaten": 20,
       "neue_jobs": 4,
@@ -638,7 +639,8 @@
         "2026-12-03": 7,
         "2026-12-04": 5,
         "2026-12-07": 4,
-        "2026-12-09": 9
+        "2026-12-09": 9,
+        "2026-12-10": 1
       },
       "per_day_kandidaten": {
         "2026-12-09": 3,
@@ -648,7 +650,7 @@
         "2026-12-01": 4
       },
       "connect_rate": 88.02816901408451,
-      "avg_dur_min": 4.263175675675676
+      "avg_dur_min": 4.484684684684685
     }
   },
   "days": {
@@ -916,9 +918,9 @@
       },
       "Paul": {
         "outbound": 4,
-        "wirk_calls": 0,
+        "wirk_calls": 1,
         "answered_outbound": 3,
-        "duration_sec": 37,
+        "duration_sec": 2004,
         "total_calls": 4,
         "neue_kandidaten": 0,
         "neue_jobs": 0,
@@ -930,10 +932,12 @@
         "per_day_calls": {
           "2026-12-10": 4
         },
-        "per_day_wirk": {},
+        "per_day_wirk": {
+          "2026-12-10": 1
+        },
         "per_day_kandidaten": {},
         "connect_rate": 75.0,
-        "avg_dur_min": 0.15416666666666667
+        "avg_dur_min": 8.35
       }
     },
     "2026-11-30": {
