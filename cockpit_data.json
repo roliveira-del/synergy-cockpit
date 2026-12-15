@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T10:15:58",
+  "generated_at": "2026-12-15T10:17:56",
   "weeks": {
     "2026-KW51": {
       "start": "2026-12-14T00:00:00",
@@ -59,9 +59,9 @@
       },
       "Paul": {
         "outbound": 26,
-        "wirk_calls": 11,
+        "wirk_calls": 12,
         "answered_outbound": 26,
-        "duration_sec": 5008,
+        "duration_sec": 5363,
         "total_calls": 26,
         "neue_kandidaten": 1,
         "neue_jobs": 0,
@@ -76,13 +76,13 @@
         },
         "per_day_wirk": {
           "2026-12-14": 10,
-          "2026-12-15": 1
+          "2026-12-15": 2
         },
         "per_day_kandidaten": {
           "2026-12-14": 1
         },
         "connect_rate": 100.0,
-        "avg_dur_min": 3.2102564102564104
+        "avg_dur_min": 3.437820512820513
       }
     },
     "2026-KW50": {
@@ -624,9 +624,9 @@
     },
     "Paul": {
       "outbound": 196,
-      "wirk_calls": 78,
+      "wirk_calls": 79,
       "answered_outbound": 173,
-      "duration_sec": 51693,
+      "duration_sec": 52048,
       "total_calls": 206,
       "neue_kandidaten": 25,
       "neue_jobs": 4,
@@ -657,7 +657,7 @@
         "2026-12-10": 8,
         "2026-12-11": 9,
         "2026-12-14": 10,
-        "2026-12-15": 1
+        "2026-12-15": 2
       },
       "per_day_kandidaten": {
         "2026-12-14": 1,
@@ -669,7 +669,7 @@
         "2026-12-01": 4
       },
       "connect_rate": 88.26530612244898,
-      "avg_dur_min": 4.182281553398059
+      "avg_dur_min": 4.211003236245955
     }
   },
   "days": {
@@ -797,9 +797,9 @@
       },
       "Paul": {
         "outbound": 2,
-        "wirk_calls": 1,
+        "wirk_calls": 2,
         "answered_outbound": 2,
-        "duration_sec": 340,
+        "duration_sec": 695,
         "total_calls": 2,
         "neue_kandidaten": 0,
         "neue_jobs": 0,
@@ -812,11 +812,11 @@
           "2026-12-15": 2
         },
         "per_day_wirk": {
-          "2026-12-15": 1
+          "2026-12-15": 2
         },
         "per_day_kandidaten": {},
         "connect_rate": 100.0,
-        "avg_dur_min": 2.8333333333333335
+        "avg_dur_min": 5.791666666666667
       }
     },
     "2026-12-07": {
