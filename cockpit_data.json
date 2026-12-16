@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:41:29",
+  "generated_at": "2026-12-16T08:53:14",
   "weeks": {
     "2026-KW51": {
       "start": "2026-12-14T00:00:00",
@@ -37,7 +37,7 @@
         "answered_outbound": 46,
         "duration_sec": 4317,
         "total_calls": 72,
-        "neue_kandidaten": 1,
+        "neue_kandidaten": 2,
         "neue_jobs": 1,
         "neue_kunden": 0,
         "assignments": 0,
@@ -53,6 +53,7 @@
           "2026-12-15": 2
         },
         "per_day_kandidaten": {
+          "2026-12-16": 1,
           "2026-12-14": 1
         },
         "connect_rate": 64.7887323943662,
@@ -581,7 +582,7 @@
       "answered_outbound": 210,
       "duration_sec": 37879,
       "total_calls": 324,
-      "neue_kandidaten": 29,
+      "neue_kandidaten": 30,
       "neue_jobs": 6,
       "neue_kunden": 23,
       "assignments": 12,
@@ -615,6 +616,7 @@
         "2026-12-15": 2
       },
       "per_day_kandidaten": {
+        "2026-12-16": 1,
         "2026-12-04": 3,
         "2026-12-08": 2,
         "2026-12-03": 11,
@@ -849,7 +851,7 @@
         "answered_outbound": 0,
         "duration_sec": 0,
         "total_calls": 0,
-        "neue_kandidaten": 0,
+        "neue_kandidaten": 1,
         "neue_jobs": 0,
         "neue_kunden": 0,
         "assignments": 0,
@@ -858,7 +860,9 @@
         "deals": 0,
         "per_day_calls": {},
         "per_day_wirk": {},
-        "per_day_kandidaten": {},
+        "per_day_kandidaten": {
+          "2026-12-16": 1
+        },
         "connect_rate": 0,
         "avg_dur_min": 0
       },
