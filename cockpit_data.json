@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T18:58:49",
+  "generated_at": "2026-12-16T19:10:40",
   "weeks": {
     "2026-KW51": {
       "start": "2026-12-14T00:00:00",
@@ -69,11 +69,11 @@
         "answered_outbound": 42,
         "duration_sec": 12941,
         "total_calls": 45,
-        "neue_kandidaten": 1,
+        "neue_kandidaten": 2,
         "neue_jobs": 2,
         "neue_kunden": 0,
-        "assignments": 2,
-        "sendouts": 2,
+        "assignments": 3,
+        "sendouts": 3,
         "interviews": 1,
         "deals": 0,
         "per_day_calls": {
@@ -87,6 +87,7 @@
           "2026-12-16": 5
         },
         "per_day_kandidaten": {
+          "2026-12-16": 1,
           "2026-12-14": 1
         },
         "connect_rate": 93.33333333333333,
@@ -642,11 +643,11 @@
       "answered_outbound": 189,
       "duration_sec": 59626,
       "total_calls": 225,
-      "neue_kandidaten": 25,
+      "neue_kandidaten": 26,
       "neue_jobs": 6,
       "neue_kunden": 22,
-      "assignments": 13,
-      "sendouts": 13,
+      "assignments": 14,
+      "sendouts": 14,
       "interviews": 2,
       "deals": 0,
       "per_day_calls": {
@@ -676,6 +677,7 @@
         "2026-12-16": 5
       },
       "per_day_kandidaten": {
+        "2026-12-16": 1,
         "2026-12-14": 1,
         "2026-12-11": 4,
         "2026-12-07": 9,
@@ -892,11 +894,11 @@
         "answered_outbound": 11,
         "duration_sec": 4655,
         "total_calls": 13,
-        "neue_kandidaten": 0,
+        "neue_kandidaten": 1,
         "neue_jobs": 1,
         "neue_kunden": 0,
-        "assignments": 1,
-        "sendouts": 1,
+        "assignments": 2,
+        "sendouts": 2,
         "interviews": 0,
         "deals": 0,
         "per_day_calls": {
@@ -905,7 +907,9 @@
         "per_day_wirk": {
           "2026-12-16": 5
         },
-        "per_day_kandidaten": {},
+        "per_day_kandidaten": {
+          "2026-12-16": 1
+        },
         "connect_rate": 84.61538461538461,
         "avg_dur_min": 5.967948717948718
       }
