@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-16T16:59:50",
+  "generated_at": "2026-12-16T17:11:51",
   "weeks": {
     "2026-KW51": {
       "start": "2026-12-14T00:00:00",
       "end": "2026-12-20T23:59:59",
       "Kevin": {
         "outbound": 109,
-        "wirk_calls": 22,
+        "wirk_calls": 23,
         "answered_outbound": 68,
-        "duration_sec": 13976,
-        "total_calls": 119,
+        "duration_sec": 14423,
+        "total_calls": 120,
         "neue_kandidaten": 4,
         "neue_jobs": 0,
         "neue_kunden": 65,
@@ -20,25 +20,25 @@
         "per_day_calls": {
           "2026-12-14": 47,
           "2026-12-15": 35,
-          "2026-12-16": 37
+          "2026-12-16": 38
         },
         "per_day_wirk": {
           "2026-12-14": 9,
           "2026-12-15": 6,
-          "2026-12-16": 7
+          "2026-12-16": 8
         },
         "per_day_kandidaten": {
           "2026-12-14": 4
         },
         "connect_rate": 62.38532110091744,
-        "avg_dur_min": 1.957422969187675
+        "avg_dur_min": 2.0031944444444445
       },
       "Robin": {
-        "outbound": 103,
+        "outbound": 108,
         "wirk_calls": 12,
-        "answered_outbound": 69,
-        "duration_sec": 7545,
-        "total_calls": 105,
+        "answered_outbound": 70,
+        "duration_sec": 7728,
+        "total_calls": 110,
         "neue_kandidaten": 2,
         "neue_jobs": 1,
         "neue_kunden": 0,
@@ -49,7 +49,7 @@
         "per_day_calls": {
           "2026-12-14": 40,
           "2026-12-15": 32,
-          "2026-12-16": 33
+          "2026-12-16": 38
         },
         "per_day_wirk": {
           "2026-12-14": 5,
@@ -60,15 +60,15 @@
           "2026-12-16": 1,
           "2026-12-14": 1
         },
-        "connect_rate": 66.99029126213593,
-        "avg_dur_min": 1.1976190476190476
+        "connect_rate": 64.81481481481481,
+        "avg_dur_min": 1.170909090909091
       },
       "Paul": {
-        "outbound": 43,
-        "wirk_calls": 18,
-        "answered_outbound": 40,
-        "duration_sec": 9086,
-        "total_calls": 43,
+        "outbound": 44,
+        "wirk_calls": 19,
+        "answered_outbound": 41,
+        "duration_sec": 9258,
+        "total_calls": 44,
         "neue_kandidaten": 1,
         "neue_jobs": 2,
         "neue_kunden": 0,
@@ -79,18 +79,18 @@
         "per_day_calls": {
           "2026-12-14": 24,
           "2026-12-15": 8,
-          "2026-12-16": 11
+          "2026-12-16": 12
         },
         "per_day_wirk": {
           "2026-12-14": 10,
           "2026-12-15": 6,
-          "2026-12-16": 2
+          "2026-12-16": 3
         },
         "per_day_kandidaten": {
           "2026-12-14": 1
         },
-        "connect_rate": 93.02325581395348,
-        "avg_dur_min": 3.521705426356589
+        "connect_rate": 93.18181818181817,
+        "avg_dur_min": 3.506818181818182
       }
     },
     "2026-KW50": {
@@ -270,8 +270,8 @@
           "2026-12-04": 2
         },
         "per_day_kandidaten": {
-          "2026-12-04": 3,
           "2026-12-03": 11,
+          "2026-12-04": 3,
           "2026-12-02": 12,
           "2026-11-30": 1
         },
@@ -528,10 +528,10 @@
     "end": "2026-12-31T23:59:59",
     "Kevin": {
       "outbound": 351,
-      "wirk_calls": 81,
+      "wirk_calls": 82,
       "answered_outbound": 227,
-      "duration_sec": 45390,
-      "total_calls": 381,
+      "duration_sec": 45837,
+      "total_calls": 382,
       "neue_kandidaten": 53,
       "neue_jobs": 6,
       "neue_kunden": 164,
@@ -553,7 +553,7 @@
         "2026-12-13": 2,
         "2026-12-14": 47,
         "2026-12-15": 35,
-        "2026-12-16": 37
+        "2026-12-16": 38
       },
       "per_day_wirk": {
         "2026-12-01": 9,
@@ -568,7 +568,7 @@
         "2026-12-13": 1,
         "2026-12-14": 9,
         "2026-12-15": 6,
-        "2026-12-16": 7
+        "2026-12-16": 8
       },
       "per_day_kandidaten": {
         "2026-12-14": 4,
@@ -582,14 +582,14 @@
         "2026-12-03": 3
       },
       "connect_rate": 64.67236467236467,
-      "avg_dur_min": 1.9855643044619422
+      "avg_dur_min": 1.9998691099476438
     },
     "Robin": {
-      "outbound": 347,
+      "outbound": 352,
       "wirk_calls": 59,
-      "answered_outbound": 233,
-      "duration_sec": 41107,
-      "total_calls": 357,
+      "answered_outbound": 234,
+      "duration_sec": 41290,
+      "total_calls": 362,
       "neue_kandidaten": 30,
       "neue_jobs": 6,
       "neue_kunden": 23,
@@ -609,7 +609,7 @@
         "2026-12-11": 14,
         "2026-12-14": 40,
         "2026-12-15": 32,
-        "2026-12-16": 33
+        "2026-12-16": 38
       },
       "per_day_wirk": {
         "2026-12-01": 5,
@@ -626,22 +626,22 @@
         "2026-12-16": 5
       },
       "per_day_kandidaten": {
+        "2026-12-03": 11,
         "2026-12-16": 1,
         "2026-12-04": 3,
         "2026-12-08": 2,
-        "2026-12-03": 11,
         "2026-12-02": 12,
         "2026-12-14": 1
       },
-      "connect_rate": 67.14697406340058,
-      "avg_dur_min": 1.919094304388422
+      "connect_rate": 66.47727272727273,
+      "avg_dur_min": 1.9010128913443831
     },
     "Paul": {
-      "outbound": 213,
-      "wirk_calls": 85,
-      "answered_outbound": 187,
-      "duration_sec": 55771,
-      "total_calls": 223,
+      "outbound": 214,
+      "wirk_calls": 86,
+      "answered_outbound": 188,
+      "duration_sec": 55943,
+      "total_calls": 224,
       "neue_kandidaten": 25,
       "neue_jobs": 6,
       "neue_kunden": 22,
@@ -660,7 +660,7 @@
         "2026-12-11": 16,
         "2026-12-14": 24,
         "2026-12-15": 8,
-        "2026-12-16": 11
+        "2026-12-16": 12
       },
       "per_day_wirk": {
         "2026-12-01": 11,
@@ -673,7 +673,7 @@
         "2026-12-11": 9,
         "2026-12-14": 10,
         "2026-12-15": 6,
-        "2026-12-16": 2
+        "2026-12-16": 3
       },
       "per_day_kandidaten": {
         "2026-12-14": 1,
@@ -684,8 +684,8 @@
         "2026-12-02": 2,
         "2026-12-01": 4
       },
-      "connect_rate": 87.79342723004694,
-      "avg_dur_min": 4.168236173393124
+      "connect_rate": 87.85046728971963,
+      "avg_dur_min": 4.162425595238095
     }
   },
   "days": {
@@ -840,10 +840,10 @@
     "2026-12-16": {
       "Kevin": {
         "outbound": 33,
-        "wirk_calls": 7,
+        "wirk_calls": 8,
         "answered_outbound": 21,
-        "duration_sec": 5832,
-        "total_calls": 37,
+        "duration_sec": 6279,
+        "total_calls": 38,
         "neue_kandidaten": 0,
         "neue_jobs": 0,
         "neue_kunden": 43,
@@ -852,21 +852,21 @@
         "interviews": 0,
         "deals": 0,
         "per_day_calls": {
-          "2026-12-16": 37
+          "2026-12-16": 38
         },
         "per_day_wirk": {
-          "2026-12-16": 7
+          "2026-12-16": 8
         },
         "per_day_kandidaten": {},
         "connect_rate": 63.63636363636363,
-        "avg_dur_min": 2.627027027027027
+        "avg_dur_min": 2.7539473684210525
       },
       "Robin": {
-        "outbound": 32,
+        "outbound": 37,
         "wirk_calls": 5,
-        "answered_outbound": 23,
-        "duration_sec": 3228,
-        "total_calls": 33,
+        "answered_outbound": 24,
+        "duration_sec": 3411,
+        "total_calls": 38,
         "neue_kandidaten": 1,
         "neue_jobs": 0,
         "neue_kunden": 0,
@@ -875,7 +875,7 @@
         "interviews": 0,
         "deals": 0,
         "per_day_calls": {
-          "2026-12-16": 33
+          "2026-12-16": 38
         },
         "per_day_wirk": {
           "2026-12-16": 5
@@ -883,15 +883,15 @@
         "per_day_kandidaten": {
           "2026-12-16": 1
         },
-        "connect_rate": 71.875,
-        "avg_dur_min": 1.6303030303030301
+        "connect_rate": 64.86486486486487,
+        "avg_dur_min": 1.4960526315789473
       },
       "Paul": {
-        "outbound": 11,
-        "wirk_calls": 2,
-        "answered_outbound": 9,
-        "duration_sec": 800,
-        "total_calls": 11,
+        "outbound": 12,
+        "wirk_calls": 3,
+        "answered_outbound": 10,
+        "duration_sec": 972,
+        "total_calls": 12,
         "neue_kandidaten": 0,
         "neue_jobs": 1,
         "neue_kunden": 0,
@@ -900,14 +900,14 @@
         "interviews": 0,
         "deals": 0,
         "per_day_calls": {
-          "2026-12-16": 11
+          "2026-12-16": 12
         },
         "per_day_wirk": {
-          "2026-12-16": 2
+          "2026-12-16": 3
         },
         "per_day_kandidaten": {},
-        "connect_rate": 81.81818181818183,
-        "avg_dur_min": 1.2121212121212122
+        "connect_rate": 83.33333333333334,
+        "avg_dur_min": 1.35
       }
     },
     "2026-12-07": {
