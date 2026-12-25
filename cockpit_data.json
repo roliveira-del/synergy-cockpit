@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T19:58:44",
+  "generated_at": "2026-12-25T07:03:23",
   "weeks": {
     "2026-KW52": {
       "start": "2026-12-21T00:00:00",
@@ -10,11 +10,11 @@
         "answered_outbound": 17,
         "duration_sec": 1222,
         "total_calls": 27,
-        "neue_kandidaten": 87,
+        "neue_kandidaten": 99,
         "neue_jobs": 1,
         "neue_kunden": 11,
-        "assignments": 40,
-        "sendouts": 40,
+        "assignments": 47,
+        "sendouts": 47,
         "interviews": 0,
         "deals": 0,
         "per_day_calls": {
@@ -27,6 +27,7 @@
           "2026-12-22": 1
         },
         "per_day_kandidaten": {
+          "2026-12-24": 12,
           "2026-12-23": 33,
           "2026-12-22": 4,
           "2026-12-21": 50
@@ -40,7 +41,7 @@
         "answered_outbound": 0,
         "duration_sec": 0,
         "total_calls": 0,
-        "neue_kandidaten": 44,
+        "neue_kandidaten": 52,
         "neue_jobs": 0,
         "neue_kunden": 0,
         "assignments": 4,
@@ -50,6 +51,7 @@
         "per_day_calls": {},
         "per_day_wirk": {},
         "per_day_kandidaten": {
+          "2026-12-24": 8,
           "2026-12-23": 26,
           "2026-12-21": 18
         },
@@ -525,11 +527,11 @@
       "answered_outbound": 284,
       "duration_sec": 55474,
       "total_calls": 502,
-      "neue_kandidaten": 145,
+      "neue_kandidaten": 157,
       "neue_jobs": 7,
       "neue_kunden": 216,
-      "assignments": 50,
-      "sendouts": 50,
+      "assignments": 57,
+      "sendouts": 57,
       "interviews": 0,
       "deals": 0,
       "per_day_calls": {
@@ -573,6 +575,7 @@
         "2026-12-22": 1
       },
       "per_day_kandidaten": {
+        "2026-12-24": 12,
         "2026-12-23": 33,
         "2026-12-22": 4,
         "2026-12-21": 50,
@@ -596,7 +599,7 @@
       "answered_outbound": 236,
       "duration_sec": 41641,
       "total_calls": 364,
-      "neue_kandidaten": 76,
+      "neue_kandidaten": 84,
       "neue_jobs": 6,
       "neue_kunden": 23,
       "assignments": 18,
@@ -634,6 +637,7 @@
         "2026-12-18": 1
       },
       "per_day_kandidaten": {
+        "2026-12-24": 8,
         "2026-12-23": 26,
         "2026-12-21": 18,
         "2026-12-16": 1,
@@ -931,9 +935,72 @@
         "answered_outbound": 0,
         "duration_sec": 0,
         "total_calls": 0,
-        "neue_kandidaten": 0,
+        "neue_kandidaten": 12,
         "neue_jobs": 0,
         "neue_kunden": 7,
+        "assignments": 7,
+        "sendouts": 7,
+        "interviews": 0,
+        "deals": 0,
+        "per_day_calls": {},
+        "per_day_wirk": {},
+        "per_day_kandidaten": {
+          "2026-12-24": 12
+        },
+        "connect_rate": 0,
+        "avg_dur_min": 0
+      },
+      "Robin": {
+        "outbound": 0,
+        "wirk_calls": 0,
+        "answered_outbound": 0,
+        "duration_sec": 0,
+        "total_calls": 0,
+        "neue_kandidaten": 8,
+        "neue_jobs": 0,
+        "neue_kunden": 0,
+        "assignments": 0,
+        "sendouts": 0,
+        "interviews": 0,
+        "deals": 0,
+        "per_day_calls": {},
+        "per_day_wirk": {},
+        "per_day_kandidaten": {
+          "2026-12-24": 8
+        },
+        "connect_rate": 0,
+        "avg_dur_min": 0
+      },
+      "Paul": {
+        "outbound": 0,
+        "wirk_calls": 0,
+        "answered_outbound": 0,
+        "duration_sec": 0,
+        "total_calls": 0,
+        "neue_kandidaten": 0,
+        "neue_jobs": 0,
+        "neue_kunden": 0,
+        "assignments": 0,
+        "sendouts": 0,
+        "interviews": 0,
+        "deals": 0,
+        "per_day_calls": {},
+        "per_day_wirk": {},
+        "per_day_kandidaten": {},
+        "connect_rate": 0,
+        "avg_dur_min": 0
+      }
+    },
+    "2026-12-25": {
+      "Kevin": {
+        "outbound": 0,
+        "wirk_calls": 0,
+        "answered_outbound": 0,
+        "duration_sec": 0,
+        "total_calls": 0,
+        "neue_kandidaten": 0,
+        "neue_jobs": 0,
+        "neue_kunden": 0,
         "assignments": 0,
         "sendouts": 0,
         "interviews": 0,
