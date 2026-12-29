@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T11:44:35",
+  "generated_at": "2026-12-29T11:46:47",
   "weeks": {
     "2026-KW53": {
       "start": "2026-12-28T00:00:00",
@@ -46,9 +46,9 @@
       },
       "Paul": {
         "outbound": 4,
-        "wirk_calls": 2,
+        "wirk_calls": 3,
         "answered_outbound": 3,
-        "duration_sec": 1917,
+        "duration_sec": 2778,
         "total_calls": 5,
         "neue_kandidaten": 0,
         "neue_jobs": 0,
@@ -63,11 +63,11 @@
         },
         "per_day_wirk": {
           "2026-12-28": 1,
-          "2026-12-29": 1
+          "2026-12-29": 2
         },
         "per_day_kandidaten": {},
         "connect_rate": 75.0,
-        "avg_dur_min": 6.39
+        "avg_dur_min": 9.26
       }
     },
     "2026-KW52": {
@@ -626,9 +626,9 @@
     },
     "Paul": {
       "outbound": 336,
-      "wirk_calls": 125,
+      "wirk_calls": 126,
       "answered_outbound": 286,
-      "duration_sec": 88064,
+      "duration_sec": 88925,
       "total_calls": 352,
       "neue_kandidaten": 41,
       "neue_jobs": 7,
@@ -675,7 +675,7 @@
         "2026-12-22": 5,
         "2026-12-23": 3,
         "2026-12-28": 1,
-        "2026-12-29": 1
+        "2026-12-29": 2
       },
       "per_day_kandidaten": {
         "2026-12-22": 12,
@@ -690,7 +690,7 @@
         "2026-12-01": 4
       },
       "connect_rate": 85.11904761904762,
-      "avg_dur_min": 4.16969696969697
+      "avg_dur_min": 4.210464015151515
     }
   },
   "days": {
@@ -800,9 +800,9 @@
       },
       "Paul": {
         "outbound": 3,
-        "wirk_calls": 1,
+        "wirk_calls": 2,
         "answered_outbound": 2,
-        "duration_sec": 1610,
+        "duration_sec": 2471,
         "total_calls": 4,
         "neue_kandidaten": 0,
         "neue_jobs": 0,
@@ -815,11 +815,11 @@
           "2026-12-29": 4
         },
         "per_day_wirk": {
-          "2026-12-29": 1
+          "2026-12-29": 2
         },
         "per_day_kandidaten": {},
         "connect_rate": 66.66666666666666,
-        "avg_dur_min": 6.708333333333333
+        "avg_dur_min": 10.295833333333333
       }
     },
     "2026-12-21": {
